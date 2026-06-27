@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skincare Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <!---jquery -->
+  <script src="jquery.js"> </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!---Poppin fonts============-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+
+<body>
+  <section class="slider-container">
+    <div class="slider-wrapper">
+      <!-- Slide 1 -->
+      <div class="slide">
+        <div class="slide-left" style="background-image: url('images/Background.png')">
+          <a href="#" class="logo">
+            <img src="images/Logo (1).png" alt="Velvety Logo" /></a>
+          <img class="product" src="images/Hero Image.png" alt="Product 1" />
+        </div>
+        <div class="slide-center">
+          <h1>Let Nature take<br />care of your body<br />and soul</h1>
+          <a href="#" class="btn">Shop now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="slide-right" style="background-image: url('images/Image1.png')">
+          <nav>
+            <ul>
+              <li class="pages">
+                <a href="#">Pages <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+                  <div class="dropdown-column">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Shop</a>
+                    <a href="#">Product Details</a>
+                    <a href="#">Checkout</a>
+                    <a href="#">Checkout Paypal</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Blog Details</a>
+                  </div>
+                  <div class="dropdown-column">
+                    <a href="#">Order Confirmation</a>
+                    <a href="#">Licenses</a>
+                    <a href="#">Changelog</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">404</a>
+                    <a href="#">401</a>
+                    <a href="#">Styleguide</a>
+                  </div>
+                </div>
+              </li>
+              <li><a href="#">HOME</a></li>
+              <li><a href="#">ABOUT</a></li>
+              <li><a href="#">LOGIN</a></li>
+              <li><a href="#">CART(0)</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-left" style="background-image: url('images/Background.png')">
+          <a href="#" class="logo">
+            <img src="images/Logo (1).png" alt="Velvety Logo" /></a>
+          <img class="product" src="images/Hero Image.png" alt="Product 2" />
+        </div>
+        <div class="slide-center">
+          <h1>Glow Naturally<br />with Plant-Based<br />Skincare</h1>
+          <a href="#" class="btn">Discover <i class="fas fa-long-arrow-alt-right"></i></a>
+        </div>
+        <div class="slide-right" style="background-image: url('images/image2.png')">
+          <nav>
+            <ul>
+              <li class="pages">
+                <a href="#">Pages <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+                  <div class="dropdown-column">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Shop</a>
+                    <a href="#">Product Details</a>
+                    <a href="#">Checkout</a>
+                    <a href="#">Checkout Paypal</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Blog Details</a>
+                  </div>
+                  <div class="dropdown-column">
+                    <a href="#">Order Confirmation</a>
+                    <a href="#">Licenses</a>
+                    <a href="#">Changelog</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">404</a>
+                    <a href="#">401</a>
+                    <a href="#">Styleguide</a>
+                  </div>
+                </div>
+              </li>
+              <li><a href="#">HOME</a></li>
+              <li><a href="#">ABOUT</a></li>
+              <li><a href="#">LOGIN</a></li>
+              <li><a href="#">CART(0)</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="slider-nav">
+      <div class="dot active" onclick="showSlide(0)"></div>
+      <div class="dot" onclick="showSlide(1)"></div>
+    </div>
+  </section>
+
+  <!-- Ingredients Section -->
+  <section class="ingredients">
+    <div class="left-side">
+      <h2> Inspired By Traditional<br> Knowledge and Nature</h2>
+      <div class="ig-1"><img src="images/PNG file 1.png" alt="Ingredient"></div>
+    </div>
+    <div class="right-side">
+      <div class="tip-1">
+        <div class="image"><img src="images/tip1.png" alt="Tip 1"></div>
+        <div class="content">
+          <h4>100% Organic</h4>
+          <p>We craft skincare using the most exquisite ingredients from the plants, earth and minerals realms.</p>
+        </div>
+      </div>
+      <div class="tip-2">
+        <div class="image"><img src="images/tip2.png" alt="Tip 2"></div>
+        <div class="content">
+          <h4>Fits Your Skin</h4>
+          <p>It's all natural and processed based on traditional knowledge with modern technology.</p>
+        </div>
+      </div>
+      <div class="tip-3">
+        <div class="image"><img src="images/tip3.png" alt="Tip 3"></div>
+        <div class="content">
+          <h4>Easy to use</h4>
+          <p>Packed with unique design as well as usefulness that can help you to perform routine skincare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="headline">
+    <div class="content-1">
+      <h6 class="feature"> Our featured products</h6>
+      <h2 class="feature-1"> Facial and skincare, natural and <br> certified organic</h2>
+    </div>
+  </section>
+  <section class="product-listing">
+    <div class="product-1">
+      <div class="image-1">
+        <img src="images/Product Image.png">
+      </div>
+      <div class="product-detail">
+        <div class="product-name">
+          <h6>CHICORI</h6>
+          <p>$20</p>
+        </div>
+        <div class="rating">
+          <div class="ratings-star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>4.0</p>
+        </div>
+      </div>
+    </div>
+    <div class="product-1">
+      <div class="image-1">
+        <img src="images/Product Image (1).png">
+      </div>
+      <div class="product-detail">
+        <div class="product-name">
+          <h6>NOTORIOUS</h6>
+          <p>$23</p>
+        </div>
+        <div class="rating">
+          <div class="ratings-star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>5.0</p>
+        </div>
+      </div>
+    </div>
+    <div class="product-1">
+      <div class="image-1">
+        <img src="images/Product Image (2).png">
+      </div>
+      <div class="product-detail">
+        <div class="product-name">
+          <h6>HOLOCENA</h6>
+          <p>$20</p>
+        </div>
+        <div class="rating">
+          <div class="ratings-star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i> 
+          </div>
+          <p>5.0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about-company">
+    <div class="about-us">
+      <div class="headline-1">
+        <h6>About us</h6>
+        <h2> Velvety Facial and <br> skincare company</h2>
+      </div>
+      <div class="text">
+        <p>Velvety is an indigenous company that specializes in the manufacture<br>
+          and development of facial and skincare products using the medicinal<br>
+          properties of the traditional First Nations pharmacopoeia,
+          with a concern <br> for sustainable development.The products offered,
+          whose benefits <br> have been scientifically confirmed, are 100% natural
+          and allow <br> you to take care of your body and mind: calming teas, energizing
+          infusions, <br> anti-inflammatory essential oils, anti-age soaps and creams, etc.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="CTA">
+    <div class="text-3">
+      <h2>Let's see the processing of our products</h2>
+    </div>
+    <a href="#" class="btn-5"> <i class="fas fa-long-arrow-alt-right"></i></a>
+  </section>
+  <section class=" product-view">
+    <div class="left">
+      <h2> All Products</h2>
+      <h1> Mild skincare & Makeup <br> Routine</h1>
+      <div class="filters">
+        <button class="btn active" data-catgory="all"> Show all</button>
+        <button class="btn" data-catgory="skincare"> Skincare</button>
+        <button class="btn" data-catgory="frangrances"> Fragrances</button>
+        <button class="btn" data-catgory="makeup"> makeup</button>
+        <button class="btn" data-catgory="Antioxidant">Antioxidant</button>
+        <button class="btn" data-catgory="groceries">groceries</button>
+        <button class="btn" data-catgory="Feeds">Feeds</button>
+        <button class="btn" data-catgory="beauty">Beauty</button>
+        <button class="btn" data-catgory="UV exposure">UV-exposure</button>
+        <button class="btn" data-catgory="Exfoliate">Exfoliate</button>
+      </div>
+    </div>
+
+    <div class="right" id="product-list"></div>
+  </section>
+  <section class="try-service">
+    <div class="left">
+      <img src="images/try.png">
+    </div>
+    <div class="right">
+      <div class="content-2">
+        <h6> Try Our Service</h6>
+        <h2> Your skin diagnosis in 3 minutes</h2>
+        <p>Say hello to a more radiant healthier you with personalized <br>skincare thats as undiviqune as you are </p>
+      </div>
+      <a href="#" class="btn-3">Start my diagnosis <i class="fas fa-long-arrow-alt-right"></i></a>
+    </div>
+  </section>
+
+  <section class="testimonial">
+    <div class="left-image">
+      <img src="images/Image (4).png">
+    </div>
+    <div class="right-testimonial">
+      <h6>Product Testimonial</h6>
+      <div class="content-3">
+          <div class="rate">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i> 
+          </div>
+      
+        <h3>"I'have been feeling pretty stressed  <br>with my skin lately so i Picked up set of <br>
+          HELOCINA skincare. Oh my <br> goodness! It was AMAZING. My skin <br>
+          felt so soft and moisturized."</h3>
+        <p> Customer Reviews</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="CTA-1">
+    <div class="cta-1">
+      <img src="images/Happy Skin.png">
+      <div class="headline-2">
+        <p> Loyalty Program </p>
+        <h5> For Happy Skin</h5>
+        <a href="#" class="btn-4">Join the Program <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+    </div>
+    <div class="cta-1">
+      <img src="images/feedback.png">
+      <div class="headline-2">
+        <p> Organic beauty is shared </p>
+        <h5> Sponsor those you love!</h5>
+        <a href="#" class="btn-4">Refer a friend <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+    </div>
+    <div class="cta-1">
+      <img src="images/beauty-treatment.png">
+      <div class="headline-2">
+        <p> Treat yourself to good weather</p>
+        <h5> At Maison Absoultion</h5>
+        <a href="#" class="btn-4">Try our treatments <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <!-- Subscribe section -->
+    <div class="subscribe">
+        <h2>Subscribe to get 10% off your first order</h2>
+        <form>
+            <input type="email" placeholder="Drop your email here">
+            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+        </form>
+    </div>
+
+    <!-- Footer content -->
+    <div class="footer-content">
+        <!-- Logo & Info -->
+        <div class="logo-section">
+           <a href="#" class="logo" style="width: 74px; height: 74px;">
+            <img src="images/Logo (2).png" alt="Velvety Logo"  style="height: 54px; width: 140px;"/></a>
+            <div class="opening-hours">
+                Opening hours<br>
+                Monday to Saturday:<br>
+                10:30 a.m. to 7 p.m.
+            </div>
+            <div class="social-icons">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+
+        <!-- Shop -->
+        <div>
+            <h4>Shop</h4>
+            <ul>
+                <li>Skincare</li>
+                <li>Facial</li>
+                <li>Soap</li>
+                <li>Candles</li>
+                <li>Auto Fragrances</li>
+                <li>Gifts</li>
+            </ul>
+        </div>
+
+        <!-- Help Desk -->
+        <div>
+            <h4>Help Desk</h4>
+            <ul>
+                <li>Chat</li>
+                <li>FAQ</li>
+                <li>Shipping & Returns</li>
+                <li>Contact</li>
+                <li>Policies</li>
+                <li>Accessibility</li>
+                <li>My Account</li>
+            </ul>
+        </div>
+
+        <!-- Stores -->
+        <div>
+            <h4>Stores</h4>
+            <ul>
+                <li>Manhattan</li>
+                <li>Brooklyn</li>
+                <li>Tokyo</li>
+                <li>Jakarta</li>
+                <li>Paris</li>
+                <li>Buenos Aires</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+        <span>© Designed by DhulusCreative. Powered by UIB.</span>
+        <span>
+            <a href="#">Licenses</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </span>
+    </div>
+</footer>
+  <script>
+    function showSlide(index) {
+      var wrapper = $('.slider-wrapper');  // no space here
+      var dots = $('.dot');
+
+      wrapper.css('transform', 'translateX(-' + (index * 100) + '%)');
+      dots.removeClass('active');
+      dots.eq(index).addClass('active');
+    }
+    
+  
+
+  </script>
+
+</body>
+
+</html>
